@@ -71,9 +71,9 @@ vllm_config:
 world:
   replicas: 1
   
-  actor_fraction: 4
+  actor_fraction: 1
   preprocessor_fraction: 0
-  finetune_fraction: 4
+  finetune_fraction: 1
 
   env_replicas: 2
 
